@@ -1,0 +1,5097 @@
+{
+ "generatedBy": "tools/gen_golden_layout.py",
+ "python": "3.14.7",
+ "source": "collage_engine.CollageEngine.generate_image",
+ "note": "Geometric values are what the legacy engine computed after the settings.margin/spacing/font/offset * (canvas_width/3508) scaling and integer truncation.",
+ "cases": [
+  {
+   "id": "landscape|japanese|A4|m80|s60|plain",
+   "orientation": "landscape",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 80,
+   "spacing": 60,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 80,
+    "spacing": 60,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 80,
+     "y": 80,
+     "w": 1644,
+     "h": 2320
+    },
+    {
+     "x": 1784,
+     "y": 80,
+     "w": 1644,
+     "h": 2320
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    1,
+    0
+   ],
+   "items": [
+    "page001.png",
+    "page002.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "width": 900,
+     "height": 1600
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|japanese|A4|m80|s60|all_special",
+   "orientation": "landscape",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 80,
+   "spacing": 60,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 80,
+    "spacing": 60,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 80,
+     "y": 80,
+     "w": 1644,
+     "h": 2320
+    },
+    {
+     "x": 1784,
+     "y": 80,
+     "w": 1644,
+     "h": 2320
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    1,
+    0
+   ],
+   "items": [
+    "page001_00.png",
+    "page002_00.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|japanese|A4|m80|s60|mixed",
+   "orientation": "landscape",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 80,
+   "spacing": 60,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 80,
+    "spacing": 60,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 80,
+     "y": 80,
+     "w": 1644,
+     "h": 2320
+    },
+    {
+     "x": 1784,
+     "y": 80,
+     "w": 1644,
+     "h": 2320
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    1,
+    0
+   ],
+   "items": [
+    "page001_00.png",
+    "page002.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|japanese|A4|m80|s60|with_blanks",
+   "orientation": "landscape",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 80,
+   "spacing": 60,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 80,
+    "spacing": 60,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 80,
+     "y": 80,
+     "w": 1644,
+     "h": 2320
+    },
+    {
+     "x": 1784,
+     "y": 80,
+     "w": 1644,
+     "h": 2320
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    1,
+    0
+   ],
+   "items": [
+    null,
+    "page002.png"
+   ],
+   "sourceSizes": [
+    null,
+    {
+     "width": 1600,
+     "height": 900
+    }
+   ],
+   "pageNums": [
+    null,
+    2
+   ]
+  },
+  {
+   "id": "landscape|japanese|A4|m0|s0|plain",
+   "orientation": "landscape",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 0,
+   "spacing": 0,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 0,
+    "spacing": 0,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 1754,
+     "h": 2480
+    },
+    {
+     "x": 1754,
+     "y": 0,
+     "w": 1754,
+     "h": 2480
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    1,
+    0
+   ],
+   "items": [
+    "page001.png",
+    "page002.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "width": 900,
+     "height": 1600
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|japanese|A4|m0|s0|all_special",
+   "orientation": "landscape",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 0,
+   "spacing": 0,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 0,
+    "spacing": 0,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 1754,
+     "h": 2480
+    },
+    {
+     "x": 1754,
+     "y": 0,
+     "w": 1754,
+     "h": 2480
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    1,
+    0
+   ],
+   "items": [
+    "page001_00.png",
+    "page002_00.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|japanese|A4|m0|s0|mixed",
+   "orientation": "landscape",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 0,
+   "spacing": 0,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 0,
+    "spacing": 0,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 1754,
+     "h": 2480
+    },
+    {
+     "x": 1754,
+     "y": 0,
+     "w": 1754,
+     "h": 2480
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    1,
+    0
+   ],
+   "items": [
+    "page001_00.png",
+    "page002.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|japanese|A4|m0|s0|with_blanks",
+   "orientation": "landscape",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 0,
+   "spacing": 0,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 0,
+    "spacing": 0,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 1754,
+     "h": 2480
+    },
+    {
+     "x": 1754,
+     "y": 0,
+     "w": 1754,
+     "h": 2480
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    1,
+    0
+   ],
+   "items": [
+    null,
+    "page002.png"
+   ],
+   "sourceSizes": [
+    null,
+    {
+     "width": 1600,
+     "height": 900
+    }
+   ],
+   "pageNums": [
+    null,
+    2
+   ]
+  },
+  {
+   "id": "landscape|japanese|A4|m300|s200|plain",
+   "orientation": "landscape",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 300,
+   "spacing": 200,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 300,
+    "spacing": 200,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 300,
+     "y": 300,
+     "w": 1354,
+     "h": 1880
+    },
+    {
+     "x": 1854,
+     "y": 300,
+     "w": 1354,
+     "h": 1880
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    1,
+    0
+   ],
+   "items": [
+    "page001.png",
+    "page002.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "width": 900,
+     "height": 1600
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|japanese|A4|m300|s200|all_special",
+   "orientation": "landscape",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 300,
+   "spacing": 200,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 300,
+    "spacing": 200,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 300,
+     "y": 300,
+     "w": 1354,
+     "h": 1880
+    },
+    {
+     "x": 1854,
+     "y": 300,
+     "w": 1354,
+     "h": 1880
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    1,
+    0
+   ],
+   "items": [
+    "page001_00.png",
+    "page002_00.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|japanese|A4|m300|s200|mixed",
+   "orientation": "landscape",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 300,
+   "spacing": 200,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 300,
+    "spacing": 200,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 300,
+     "y": 300,
+     "w": 1354,
+     "h": 1880
+    },
+    {
+     "x": 1854,
+     "y": 300,
+     "w": 1354,
+     "h": 1880
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    1,
+    0
+   ],
+   "items": [
+    "page001_00.png",
+    "page002.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|japanese|A4|m300|s200|with_blanks",
+   "orientation": "landscape",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 300,
+   "spacing": 200,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 300,
+    "spacing": 200,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 300,
+     "y": 300,
+     "w": 1354,
+     "h": 1880
+    },
+    {
+     "x": 1854,
+     "y": 300,
+     "w": 1354,
+     "h": 1880
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    1,
+    0
+   ],
+   "items": [
+    null,
+    "page002.png"
+   ],
+   "sourceSizes": [
+    null,
+    {
+     "width": 1600,
+     "height": 900
+    }
+   ],
+   "pageNums": [
+    null,
+    2
+   ]
+  },
+  {
+   "id": "landscape|chinese|A4|m80|s60|plain",
+   "orientation": "landscape",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 80,
+   "spacing": 60,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 80,
+    "spacing": 60,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 80,
+     "y": 80,
+     "w": 1644,
+     "h": 2320
+    },
+    {
+     "x": 1784,
+     "y": 80,
+     "w": 1644,
+     "h": 2320
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    0,
+    1
+   ],
+   "items": [
+    "page001.png",
+    "page002.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "width": 900,
+     "height": 1600
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|chinese|A4|m80|s60|all_special",
+   "orientation": "landscape",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 80,
+   "spacing": 60,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 80,
+    "spacing": 60,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 80,
+     "y": 80,
+     "w": 1644,
+     "h": 2320
+    },
+    {
+     "x": 1784,
+     "y": 80,
+     "w": 1644,
+     "h": 2320
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    0,
+    1
+   ],
+   "items": [
+    "page001_00.png",
+    "page002_00.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|chinese|A4|m80|s60|mixed",
+   "orientation": "landscape",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 80,
+   "spacing": 60,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 80,
+    "spacing": 60,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 80,
+     "y": 80,
+     "w": 1644,
+     "h": 2320
+    },
+    {
+     "x": 1784,
+     "y": 80,
+     "w": 1644,
+     "h": 2320
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    0,
+    1
+   ],
+   "items": [
+    "page001_00.png",
+    "page002.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|chinese|A4|m80|s60|with_blanks",
+   "orientation": "landscape",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 80,
+   "spacing": 60,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 80,
+    "spacing": 60,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 80,
+     "y": 80,
+     "w": 1644,
+     "h": 2320
+    },
+    {
+     "x": 1784,
+     "y": 80,
+     "w": 1644,
+     "h": 2320
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    0,
+    1
+   ],
+   "items": [
+    null,
+    "page002.png"
+   ],
+   "sourceSizes": [
+    null,
+    {
+     "width": 1600,
+     "height": 900
+    }
+   ],
+   "pageNums": [
+    null,
+    2
+   ]
+  },
+  {
+   "id": "landscape|chinese|A4|m0|s0|plain",
+   "orientation": "landscape",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 0,
+   "spacing": 0,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 0,
+    "spacing": 0,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 1754,
+     "h": 2480
+    },
+    {
+     "x": 1754,
+     "y": 0,
+     "w": 1754,
+     "h": 2480
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    0,
+    1
+   ],
+   "items": [
+    "page001.png",
+    "page002.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "width": 900,
+     "height": 1600
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|chinese|A4|m0|s0|all_special",
+   "orientation": "landscape",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 0,
+   "spacing": 0,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 0,
+    "spacing": 0,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 1754,
+     "h": 2480
+    },
+    {
+     "x": 1754,
+     "y": 0,
+     "w": 1754,
+     "h": 2480
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    0,
+    1
+   ],
+   "items": [
+    "page001_00.png",
+    "page002_00.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|chinese|A4|m0|s0|mixed",
+   "orientation": "landscape",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 0,
+   "spacing": 0,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 0,
+    "spacing": 0,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 1754,
+     "h": 2480
+    },
+    {
+     "x": 1754,
+     "y": 0,
+     "w": 1754,
+     "h": 2480
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    0,
+    1
+   ],
+   "items": [
+    "page001_00.png",
+    "page002.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|chinese|A4|m0|s0|with_blanks",
+   "orientation": "landscape",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 0,
+   "spacing": 0,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 0,
+    "spacing": 0,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 1754,
+     "h": 2480
+    },
+    {
+     "x": 1754,
+     "y": 0,
+     "w": 1754,
+     "h": 2480
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    0,
+    1
+   ],
+   "items": [
+    null,
+    "page002.png"
+   ],
+   "sourceSizes": [
+    null,
+    {
+     "width": 1600,
+     "height": 900
+    }
+   ],
+   "pageNums": [
+    null,
+    2
+   ]
+  },
+  {
+   "id": "landscape|chinese|A4|m300|s200|plain",
+   "orientation": "landscape",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 300,
+   "spacing": 200,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 300,
+    "spacing": 200,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 300,
+     "y": 300,
+     "w": 1354,
+     "h": 1880
+    },
+    {
+     "x": 1854,
+     "y": 300,
+     "w": 1354,
+     "h": 1880
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    0,
+    1
+   ],
+   "items": [
+    "page001.png",
+    "page002.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "width": 900,
+     "height": 1600
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|chinese|A4|m300|s200|all_special",
+   "orientation": "landscape",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 300,
+   "spacing": 200,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 300,
+    "spacing": 200,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 300,
+     "y": 300,
+     "w": 1354,
+     "h": 1880
+    },
+    {
+     "x": 1854,
+     "y": 300,
+     "w": 1354,
+     "h": 1880
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    0,
+    1
+   ],
+   "items": [
+    "page001_00.png",
+    "page002_00.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|chinese|A4|m300|s200|mixed",
+   "orientation": "landscape",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 300,
+   "spacing": 200,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 300,
+    "spacing": 200,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 300,
+     "y": 300,
+     "w": 1354,
+     "h": 1880
+    },
+    {
+     "x": 1854,
+     "y": 300,
+     "w": 1354,
+     "h": 1880
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    0,
+    1
+   ],
+   "items": [
+    "page001_00.png",
+    "page002.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|chinese|A4|m300|s200|with_blanks",
+   "orientation": "landscape",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 300,
+   "spacing": 200,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 3508,
+    "h": 2480
+   },
+   "scaled": {
+    "margin": 300,
+    "spacing": 200,
+    "fontSize": 40,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1.0
+   },
+   "tiles": [
+    {
+     "x": 300,
+     "y": 300,
+     "w": 1354,
+     "h": 1880
+    },
+    {
+     "x": 1854,
+     "y": 300,
+     "w": 1354,
+     "h": 1880
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1754,
+     "y1": 2480
+    },
+    {
+     "x0": 1754,
+     "y0": 0,
+     "x1": 3508,
+     "y1": 2480
+    }
+   ],
+   "slotOrder": [
+    0,
+    1
+   ],
+   "items": [
+    null,
+    "page002.png"
+   ],
+   "sourceSizes": [
+    null,
+    {
+     "width": 1600,
+     "height": 900
+    }
+   ],
+   "pageNums": [
+    null,
+    2
+   ]
+  },
+  {
+   "id": "portrait|japanese|A4|m80|s60|plain",
+   "orientation": "portrait",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 80,
+   "spacing": 60,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 56,
+    "spacing": 42,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 56,
+     "y": 56,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 1261,
+     "y": 56,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 56,
+     "y": 1775,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 1261,
+     "y": 1775,
+     "w": 1163,
+     "h": 1677
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "items": [
+    "page001.png",
+    "page002.png",
+    "page003.png",
+    "page004.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|japanese|A4|m80|s60|all_special",
+   "orientation": "portrait",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 80,
+   "spacing": 60,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 56,
+    "spacing": 42,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 56,
+     "y": 56,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 1261,
+     "y": 56,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 56,
+     "y": 1775,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 1261,
+     "y": 1775,
+     "w": 1163,
+     "h": 1677
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "items": [
+    "page001_00.png",
+    "page002_00.png",
+    "page003_00.png",
+    "page004_00.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    },
+    {
+     "width": 400,
+     "height": 2000
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|japanese|A4|m80|s60|mixed",
+   "orientation": "portrait",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 80,
+   "spacing": 60,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 56,
+    "spacing": 42,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 56,
+     "y": 56,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 1261,
+     "y": 56,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 56,
+     "y": 1775,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 1261,
+     "y": 1775,
+     "w": 1163,
+     "h": 1677
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "items": [
+    "page001_00.png",
+    "page002.png",
+    "page003_00.png",
+    "page004.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    },
+    {
+     "width": 400,
+     "height": 2000
+    },
+    {
+     "width": 1601,
+     "height": 901
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|japanese|A4|m80|s60|with_blanks",
+   "orientation": "portrait",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 80,
+   "spacing": 60,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 56,
+    "spacing": 42,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 56,
+     "y": 56,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 1261,
+     "y": 56,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 56,
+     "y": 1775,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 1261,
+     "y": 1775,
+     "w": 1163,
+     "h": 1677
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "items": [
+    null,
+    "page002.png",
+    null,
+    "page004.png"
+   ],
+   "sourceSizes": [
+    null,
+    {
+     "width": 1600,
+     "height": 900
+    },
+    null,
+    {
+     "width": 900,
+     "height": 1600
+    }
+   ],
+   "pageNums": [
+    null,
+    2,
+    null,
+    4
+   ]
+  },
+  {
+   "id": "portrait|japanese|A4|m0|s0|plain",
+   "orientation": "portrait",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 0,
+   "spacing": 0,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 0,
+    "spacing": 0,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 1240,
+     "y": 0,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 0,
+     "y": 1754,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 1240,
+     "y": 1754,
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "items": [
+    "page001.png",
+    "page002.png",
+    "page003.png",
+    "page004.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|japanese|A4|m0|s0|all_special",
+   "orientation": "portrait",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 0,
+   "spacing": 0,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 0,
+    "spacing": 0,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 1240,
+     "y": 0,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 0,
+     "y": 1754,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 1240,
+     "y": 1754,
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "items": [
+    "page001_00.png",
+    "page002_00.png",
+    "page003_00.png",
+    "page004_00.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    },
+    {
+     "width": 400,
+     "height": 2000
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|japanese|A4|m0|s0|mixed",
+   "orientation": "portrait",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 0,
+   "spacing": 0,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 0,
+    "spacing": 0,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 1240,
+     "y": 0,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 0,
+     "y": 1754,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 1240,
+     "y": 1754,
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "items": [
+    "page001_00.png",
+    "page002.png",
+    "page003_00.png",
+    "page004.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    },
+    {
+     "width": 400,
+     "height": 2000
+    },
+    {
+     "width": 1601,
+     "height": 901
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|japanese|A4|m0|s0|with_blanks",
+   "orientation": "portrait",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 0,
+   "spacing": 0,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 0,
+    "spacing": 0,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 1240,
+     "y": 0,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 0,
+     "y": 1754,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 1240,
+     "y": 1754,
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "items": [
+    null,
+    "page002.png",
+    null,
+    "page004.png"
+   ],
+   "sourceSizes": [
+    null,
+    {
+     "width": 1600,
+     "height": 900
+    },
+    null,
+    {
+     "width": 900,
+     "height": 1600
+    }
+   ],
+   "pageNums": [
+    null,
+    2,
+    null,
+    4
+   ]
+  },
+  {
+   "id": "portrait|japanese|A4|m300|s200|plain",
+   "orientation": "portrait",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 300,
+   "spacing": 200,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 212,
+    "spacing": 141,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 212,
+     "y": 212,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 1310,
+     "y": 212,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 212,
+     "y": 1824,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 1310,
+     "y": 1824,
+     "w": 957,
+     "h": 1471
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "items": [
+    "page001.png",
+    "page002.png",
+    "page003.png",
+    "page004.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|japanese|A4|m300|s200|all_special",
+   "orientation": "portrait",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 300,
+   "spacing": 200,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 212,
+    "spacing": 141,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 212,
+     "y": 212,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 1310,
+     "y": 212,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 212,
+     "y": 1824,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 1310,
+     "y": 1824,
+     "w": 957,
+     "h": 1471
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "items": [
+    "page001_00.png",
+    "page002_00.png",
+    "page003_00.png",
+    "page004_00.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    },
+    {
+     "width": 400,
+     "height": 2000
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|japanese|A4|m300|s200|mixed",
+   "orientation": "portrait",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 300,
+   "spacing": 200,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 212,
+    "spacing": 141,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 212,
+     "y": 212,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 1310,
+     "y": 212,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 212,
+     "y": 1824,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 1310,
+     "y": 1824,
+     "w": 957,
+     "h": 1471
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "items": [
+    "page001_00.png",
+    "page002.png",
+    "page003_00.png",
+    "page004.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    },
+    {
+     "width": 400,
+     "height": 2000
+    },
+    {
+     "width": 1601,
+     "height": 901
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|japanese|A4|m300|s200|with_blanks",
+   "orientation": "portrait",
+   "mode": "japanese",
+   "paper": "A4",
+   "margin": 300,
+   "spacing": 200,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 212,
+    "spacing": 141,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 212,
+     "y": 212,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 1310,
+     "y": 212,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 212,
+     "y": 1824,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 1310,
+     "y": 1824,
+     "w": 957,
+     "h": 1471
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "items": [
+    null,
+    "page002.png",
+    null,
+    "page004.png"
+   ],
+   "sourceSizes": [
+    null,
+    {
+     "width": 1600,
+     "height": 900
+    },
+    null,
+    {
+     "width": 900,
+     "height": 1600
+    }
+   ],
+   "pageNums": [
+    null,
+    2,
+    null,
+    4
+   ]
+  },
+  {
+   "id": "portrait|chinese|A4|m80|s60|plain",
+   "orientation": "portrait",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 80,
+   "spacing": 60,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 56,
+    "spacing": 42,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 56,
+     "y": 56,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 1261,
+     "y": 56,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 56,
+     "y": 1775,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 1261,
+     "y": 1775,
+     "w": 1163,
+     "h": 1677
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "items": [
+    "page001.png",
+    "page002.png",
+    "page003.png",
+    "page004.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|chinese|A4|m80|s60|all_special",
+   "orientation": "portrait",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 80,
+   "spacing": 60,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 56,
+    "spacing": 42,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 56,
+     "y": 56,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 1261,
+     "y": 56,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 56,
+     "y": 1775,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 1261,
+     "y": 1775,
+     "w": 1163,
+     "h": 1677
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "items": [
+    "page001_00.png",
+    "page002_00.png",
+    "page003_00.png",
+    "page004_00.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    },
+    {
+     "width": 400,
+     "height": 2000
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|chinese|A4|m80|s60|mixed",
+   "orientation": "portrait",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 80,
+   "spacing": 60,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 56,
+    "spacing": 42,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 56,
+     "y": 56,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 1261,
+     "y": 56,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 56,
+     "y": 1775,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 1261,
+     "y": 1775,
+     "w": 1163,
+     "h": 1677
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "items": [
+    "page001_00.png",
+    "page002.png",
+    "page003_00.png",
+    "page004.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    },
+    {
+     "width": 400,
+     "height": 2000
+    },
+    {
+     "width": 1601,
+     "height": 901
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|chinese|A4|m80|s60|with_blanks",
+   "orientation": "portrait",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 80,
+   "spacing": 60,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 56,
+    "spacing": 42,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 56,
+     "y": 56,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 1261,
+     "y": 56,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 56,
+     "y": 1775,
+     "w": 1163,
+     "h": 1677
+    },
+    {
+     "x": 1261,
+     "y": 1775,
+     "w": 1163,
+     "h": 1677
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "items": [
+    null,
+    "page002.png",
+    null,
+    "page004.png"
+   ],
+   "sourceSizes": [
+    null,
+    {
+     "width": 1600,
+     "height": 900
+    },
+    null,
+    {
+     "width": 900,
+     "height": 1600
+    }
+   ],
+   "pageNums": [
+    null,
+    2,
+    null,
+    4
+   ]
+  },
+  {
+   "id": "portrait|chinese|A4|m0|s0|plain",
+   "orientation": "portrait",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 0,
+   "spacing": 0,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 0,
+    "spacing": 0,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 1240,
+     "y": 0,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 0,
+     "y": 1754,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 1240,
+     "y": 1754,
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "items": [
+    "page001.png",
+    "page002.png",
+    "page003.png",
+    "page004.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|chinese|A4|m0|s0|all_special",
+   "orientation": "portrait",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 0,
+   "spacing": 0,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 0,
+    "spacing": 0,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 1240,
+     "y": 0,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 0,
+     "y": 1754,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 1240,
+     "y": 1754,
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "items": [
+    "page001_00.png",
+    "page002_00.png",
+    "page003_00.png",
+    "page004_00.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    },
+    {
+     "width": 400,
+     "height": 2000
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|chinese|A4|m0|s0|mixed",
+   "orientation": "portrait",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 0,
+   "spacing": 0,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 0,
+    "spacing": 0,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 1240,
+     "y": 0,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 0,
+     "y": 1754,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 1240,
+     "y": 1754,
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "items": [
+    "page001_00.png",
+    "page002.png",
+    "page003_00.png",
+    "page004.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    },
+    {
+     "width": 400,
+     "height": 2000
+    },
+    {
+     "width": 1601,
+     "height": 901
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|chinese|A4|m0|s0|with_blanks",
+   "orientation": "portrait",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 0,
+   "spacing": 0,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 0,
+    "spacing": 0,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 1240,
+     "y": 0,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 0,
+     "y": 1754,
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "x": 1240,
+     "y": 1754,
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "items": [
+    null,
+    "page002.png",
+    null,
+    "page004.png"
+   ],
+   "sourceSizes": [
+    null,
+    {
+     "width": 1600,
+     "height": 900
+    },
+    null,
+    {
+     "width": 900,
+     "height": 1600
+    }
+   ],
+   "pageNums": [
+    null,
+    2,
+    null,
+    4
+   ]
+  },
+  {
+   "id": "portrait|chinese|A4|m300|s200|plain",
+   "orientation": "portrait",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 300,
+   "spacing": 200,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 212,
+    "spacing": 141,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 212,
+     "y": 212,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 1310,
+     "y": 212,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 212,
+     "y": 1824,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 1310,
+     "y": 1824,
+     "w": 957,
+     "h": 1471
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "items": [
+    "page001.png",
+    "page002.png",
+    "page003.png",
+    "page004.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|chinese|A4|m300|s200|all_special",
+   "orientation": "portrait",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 300,
+   "spacing": 200,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 212,
+    "spacing": 141,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 212,
+     "y": 212,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 1310,
+     "y": 212,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 212,
+     "y": 1824,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 1310,
+     "y": 1824,
+     "w": 957,
+     "h": 1471
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "items": [
+    "page001_00.png",
+    "page002_00.png",
+    "page003_00.png",
+    "page004_00.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    },
+    {
+     "width": 400,
+     "height": 2000
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|chinese|A4|m300|s200|mixed",
+   "orientation": "portrait",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 300,
+   "spacing": 200,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 212,
+    "spacing": 141,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 212,
+     "y": 212,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 1310,
+     "y": 212,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 212,
+     "y": 1824,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 1310,
+     "y": 1824,
+     "w": 957,
+     "h": 1471
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "items": [
+    "page001_00.png",
+    "page002.png",
+    "page003_00.png",
+    "page004.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    },
+    {
+     "width": 400,
+     "height": 2000
+    },
+    {
+     "width": 1601,
+     "height": 901
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|chinese|A4|m300|s200|with_blanks",
+   "orientation": "portrait",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 300,
+   "spacing": 200,
+   "fontSize": 40,
+   "pageOffsetX": 0,
+   "pageOffsetY": 0,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 212,
+    "spacing": 141,
+    "fontSize": 28,
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 212,
+     "y": 212,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 1310,
+     "y": 212,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 212,
+     "y": 1824,
+     "w": 957,
+     "h": 1471
+    },
+    {
+     "x": 1310,
+     "y": 1824,
+     "w": 957,
+     "h": 1471
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "items": [
+    null,
+    "page002.png",
+    null,
+    "page004.png"
+   ],
+   "sourceSizes": [
+    null,
+    {
+     "width": 1600,
+     "height": 900
+    },
+    null,
+    {
+     "width": 900,
+     "height": 1600
+    }
+   ],
+   "pageNums": [
+    null,
+    2,
+    null,
+    4
+   ]
+  },
+  {
+   "id": "landscape|japanese|A3|m80|s60|plain",
+   "orientation": "landscape",
+   "mode": "japanese",
+   "paper": "A3",
+   "margin": 80,
+   "spacing": 60,
+   "fontSize": 40,
+   "pageOffsetX": 25,
+   "pageOffsetY": -30,
+   "canvasPx": {
+    "w": 4961,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 113,
+    "spacing": 84,
+    "fontSize": 56,
+    "offsetX": 35,
+    "offsetY": -42,
+    "scale": 1.4141961231470923
+   },
+   "tiles": [
+    {
+     "x": 113,
+     "y": 113,
+     "w": 2325,
+     "h": 3282
+    },
+    {
+     "x": 2522,
+     "y": 113,
+     "w": 2325,
+     "h": 3282
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 3508
+    },
+    {
+     "x0": 2480,
+     "y0": 0,
+     "x1": 4961,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    1,
+    0
+   ],
+   "items": [
+    "page001.png",
+    "page002.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "width": 900,
+     "height": 1600
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|japanese|A3|m80|s60|all_special",
+   "orientation": "landscape",
+   "mode": "japanese",
+   "paper": "A3",
+   "margin": 80,
+   "spacing": 60,
+   "fontSize": 40,
+   "pageOffsetX": 25,
+   "pageOffsetY": -30,
+   "canvasPx": {
+    "w": 4961,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 113,
+    "spacing": 84,
+    "fontSize": 56,
+    "offsetX": 35,
+    "offsetY": -42,
+    "scale": 1.4141961231470923
+   },
+   "tiles": [
+    {
+     "x": 113,
+     "y": 113,
+     "w": 2325,
+     "h": 3282
+    },
+    {
+     "x": 2522,
+     "y": 113,
+     "w": 2325,
+     "h": 3282
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 3508
+    },
+    {
+     "x0": 2480,
+     "y0": 0,
+     "x1": 4961,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    1,
+    0
+   ],
+   "items": [
+    "page001_00.png",
+    "page002_00.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|japanese|A3|m80|s60|mixed",
+   "orientation": "landscape",
+   "mode": "japanese",
+   "paper": "A3",
+   "margin": 80,
+   "spacing": 60,
+   "fontSize": 40,
+   "pageOffsetX": 25,
+   "pageOffsetY": -30,
+   "canvasPx": {
+    "w": 4961,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 113,
+    "spacing": 84,
+    "fontSize": 56,
+    "offsetX": 35,
+    "offsetY": -42,
+    "scale": 1.4141961231470923
+   },
+   "tiles": [
+    {
+     "x": 113,
+     "y": 113,
+     "w": 2325,
+     "h": 3282
+    },
+    {
+     "x": 2522,
+     "y": 113,
+     "w": 2325,
+     "h": 3282
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 3508
+    },
+    {
+     "x0": 2480,
+     "y0": 0,
+     "x1": 4961,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    1,
+    0
+   ],
+   "items": [
+    "page001_00.png",
+    "page002.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    }
+   ],
+   "pageNums": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "landscape|japanese|A3|m80|s60|with_blanks",
+   "orientation": "landscape",
+   "mode": "japanese",
+   "paper": "A3",
+   "margin": 80,
+   "spacing": 60,
+   "fontSize": 40,
+   "pageOffsetX": 25,
+   "pageOffsetY": -30,
+   "canvasPx": {
+    "w": 4961,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 113,
+    "spacing": 84,
+    "fontSize": 56,
+    "offsetX": 35,
+    "offsetY": -42,
+    "scale": 1.4141961231470923
+   },
+   "tiles": [
+    {
+     "x": 113,
+     "y": 113,
+     "w": 2325,
+     "h": 3282
+    },
+    {
+     "x": 2522,
+     "y": 113,
+     "w": 2325,
+     "h": 3282
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 3508
+    },
+    {
+     "x0": 2480,
+     "y0": 0,
+     "x1": 4961,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    1,
+    0
+   ],
+   "items": [
+    null,
+    "page002.png"
+   ],
+   "sourceSizes": [
+    null,
+    {
+     "width": 1600,
+     "height": 900
+    }
+   ],
+   "pageNums": [
+    null,
+    2
+   ]
+  },
+  {
+   "id": "portrait|chinese|A4|m55|s95|plain",
+   "orientation": "portrait",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 55,
+   "spacing": 95,
+   "fontSize": 48,
+   "pageOffsetX": -15,
+   "pageOffsetY": 46,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 38,
+    "spacing": 67,
+    "fontSize": 33,
+    "offsetX": -10,
+    "offsetY": 32,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 38,
+     "y": 38,
+     "w": 1168,
+     "h": 1682
+    },
+    {
+     "x": 1273,
+     "y": 38,
+     "w": 1168,
+     "h": 1682
+    },
+    {
+     "x": 38,
+     "y": 1787,
+     "w": 1168,
+     "h": 1682
+    },
+    {
+     "x": 1273,
+     "y": 1787,
+     "w": 1168,
+     "h": 1682
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "items": [
+    "page001.png",
+    "page002.png",
+    "page003.png",
+    "page004.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|chinese|A4|m55|s95|all_special",
+   "orientation": "portrait",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 55,
+   "spacing": 95,
+   "fontSize": 48,
+   "pageOffsetX": -15,
+   "pageOffsetY": 46,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 38,
+    "spacing": 67,
+    "fontSize": 33,
+    "offsetX": -10,
+    "offsetY": 32,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 38,
+     "y": 38,
+     "w": 1168,
+     "h": 1682
+    },
+    {
+     "x": 1273,
+     "y": 38,
+     "w": 1168,
+     "h": 1682
+    },
+    {
+     "x": 38,
+     "y": 1787,
+     "w": 1168,
+     "h": 1682
+    },
+    {
+     "x": 1273,
+     "y": 1787,
+     "w": 1168,
+     "h": 1682
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "items": [
+    "page001_00.png",
+    "page002_00.png",
+    "page003_00.png",
+    "page004_00.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 900,
+     "height": 1600
+    },
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    },
+    {
+     "width": 400,
+     "height": 2000
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|chinese|A4|m55|s95|mixed",
+   "orientation": "portrait",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 55,
+   "spacing": 95,
+   "fontSize": 48,
+   "pageOffsetX": -15,
+   "pageOffsetY": 46,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 38,
+    "spacing": 67,
+    "fontSize": 33,
+    "offsetX": -10,
+    "offsetY": 32,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 38,
+     "y": 38,
+     "w": 1168,
+     "h": 1682
+    },
+    {
+     "x": 1273,
+     "y": 38,
+     "w": 1168,
+     "h": 1682
+    },
+    {
+     "x": 38,
+     "y": 1787,
+     "w": 1168,
+     "h": 1682
+    },
+    {
+     "x": 1273,
+     "y": 1787,
+     "w": 1168,
+     "h": 1682
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "items": [
+    "page001_00.png",
+    "page002.png",
+    "page003_00.png",
+    "page004.png"
+   ],
+   "sourceSizes": [
+    {
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "width": 2000,
+     "height": 400
+    },
+    {
+     "width": 400,
+     "height": 2000
+    },
+    {
+     "width": 1601,
+     "height": 901
+    }
+   ],
+   "pageNums": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "portrait|chinese|A4|m55|s95|with_blanks",
+   "orientation": "portrait",
+   "mode": "chinese",
+   "paper": "A4",
+   "margin": 55,
+   "spacing": 95,
+   "fontSize": 48,
+   "pageOffsetX": -15,
+   "pageOffsetY": 46,
+   "canvasPx": {
+    "w": 2480,
+    "h": 3508
+   },
+   "scaled": {
+    "margin": 38,
+    "spacing": 67,
+    "fontSize": 33,
+    "offsetX": -10,
+    "offsetY": 32,
+    "scale": 0.7069555302166477
+   },
+   "tiles": [
+    {
+     "x": 38,
+     "y": 38,
+     "w": 1168,
+     "h": 1682
+    },
+    {
+     "x": 1273,
+     "y": 38,
+     "w": 1168,
+     "h": 1682
+    },
+    {
+     "x": 38,
+     "y": 1787,
+     "w": 1168,
+     "h": 1682
+    },
+    {
+     "x": 1273,
+     "y": 1787,
+     "w": 1168,
+     "h": 1682
+    }
+   ],
+   "regions": [
+    {
+     "x0": 0,
+     "y0": 0,
+     "x1": 1240,
+     "y1": 1754
+    },
+    {
+     "x0": 1240,
+     "y0": 0,
+     "x1": 2480,
+     "y1": 1754
+    },
+    {
+     "x0": 0,
+     "y0": 1754,
+     "x1": 1240,
+     "y1": 3508
+    },
+    {
+     "x0": 1240,
+     "y0": 1754,
+     "x1": 2480,
+     "y1": 3508
+    }
+   ],
+   "slotOrder": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "items": [
+    null,
+    "page002.png",
+    null,
+    "page004.png"
+   ],
+   "sourceSizes": [
+    null,
+    {
+     "width": 1600,
+     "height": 900
+    },
+    null,
+    {
+     "width": 900,
+     "height": 1600
+    }
+   ],
+   "pageNums": [
+    null,
+    2,
+    null,
+    4
+   ]
+  }
+ ]
+}

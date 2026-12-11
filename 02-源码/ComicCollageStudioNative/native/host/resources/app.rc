@@ -1,0 +1,50 @@
+// Resource script for ComicCollageStudioNative.
+//
+// 04 §3 requires an icon and a manifest declaring DPI awareness and long-path support.
+// Both are compiled into the executable from here, so the delivered EXE carries them
+// without any runtime file beside it.
+//
+// The manifest is embedded as resource type 24 (RT_MANIFEST) with id 1, which is what
+// Windows reads. Embedding it rather than relying on a side-by-side .manifest file is what
+// makes the declarations survive being copied around as a single EXE.
+#include <windows.h>
+
+// Icon: id 1 is the application icon (LoadIcon / Shell uses the lowest-numbered group).
+1 ICON "app.ico"
+
+// Version info, so Explorer's Properties page shows something meaningful instead of blanks.
+// The version is kept in one place (CMakeLists sets CCS_APP_VERSION) but a .rc cannot read
+// a CMake variable, so it is written here and checked against the app version in tests.
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION     1,0,0,0
+PRODUCTVERSION  1,0,0,0
+FILEFLAGSMASK   0x3fL
+FILEFLAGS       0x0L
+FILEOS          VOS_NT_WINDOWS32
+FILETYPE        VFT_APP
+FILESUBTYPE     VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "CompanyName",      "WoodWindow"
+            VALUE "FileDescription",  "Comic Collage Studio"
+            VALUE "FileVersion",      "1.0.0.0"
+            VALUE "InternalName",     "ComicCollageStudioNative"
+            VALUE "OriginalFilename", "ComicCollageStudioNative.exe"
+            VALUE "ProductName",      "Comic Collage Studio"
+            VALUE "ProductVersion",   "1.0.0.0"
+            // Stated honestly: this build is not code-signed. 04 §3 forbids implying a
+            // trusted publisher when there is none.
+            VALUE "LegalCopyright",   "Unsigned build"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+// The application manifest.
+1 RT_MANIFEST "app.manifest"

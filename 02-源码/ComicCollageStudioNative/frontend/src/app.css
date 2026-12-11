@@ -1,0 +1,592 @@
+/**
+ * Design tokens and the shared utility layer.
+ *
+ * The direction is a "排版工作台" (a typesetting bench), not a dashboard: warm paper-grey
+ * surfaces, near-square controls, hairline rules, short archive numbers, and a restrained
+ * apricot-gold reserved for selection and the few places that need attention.
+ *
+ * Every colour is a custom property so a workspace never hard-codes a hex value, and so the
+ * optional dark theme (the concept's 05-深色备选) is a variable swap rather than a second
+ * stylesheet. Light is the default: the concept hand-off says the user asked for light, and
+ * light is also the honest background against which a white printed page is judged.
+ *
+ * Naming is deliberately stable: `--ccs-*` names are referenced by every component. The
+ * legacy names (`--ccs-radius-lg`, `--ccs-card`, `--ccs-accent-hover`) are kept as aliases
+ * because a workspace that has not been migrated yet must still render correctly rather
+ * than fall back to transparent backgrounds.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces, light to dark. */
+  --ccs-bg: #eceae4;
+  --ccs-sidebar: #f2f0e9;
+  --ccs-panel: #f2f0e9;
+  --ccs-panel-2: #f7f5ef;
+  --ccs-canvas: #e4e2da;
+  --ccs-inset: #fbfaf6;
+
+  /* Lines. */
+  --ccs-border: #d0cec3;
+  --ccs-border-soft: #e2dfd5;
+  --ccs-border-strong: #b9b6a9;
+
+  /* Text. */
+  --ccs-text: #292e28;
+  --ccs-text-soft: #454a42;
+  --ccs-muted: #767569;
+  --ccs-disabled: #a5a297;
+
+  /* Accent: apricot gold, for selection and the few "this is the live thing" markers. */
+  --ccs-accent: #ae7c45;
+  --ccs-accent-hover: #9a6c3b;
+  --ccs-accent-soft: #efe4d3;
+  --ccs-accent-ink: #6b4a22;
+
+  /* Ink button: the concept's near-black primary action. */
+  --ccs-ink: #292e28;
+  --ccs-ink-hover: #3a4038;
+  --ccs-signal: #788364;
+  --ccs-marker: #cfad79;
+  --ccs-shadow: 0 12px 30px #28282020;
+  --ccs-rail-width: 204px;
+  --ccs-inspector-width: 266px;
+  --ccs-main-pad: 28px;
+  --ccs-workspace-gap: 18px;
+
+  /* State. */
+  --ccs-danger: #a8402f;
+  --ccs-danger-soft: #f4e0dc;
+  --ccs-warning: #8a6516;
+  --ccs-warning-soft: #f6ecd6;
+  --ccs-ok: #47643f;
+  --ccs-ok-soft: #e3ebdd;
+
+  /* Shape: near-square. 2px, hairline borders, no pill buttons except explicit chips. */
+  --ccs-radius: 2px;
+  --ccs-radius-sm: 2px;
+  --ccs-radius-md: 2px;
+  --ccs-radius-lg: 3px;
+  --ccs-gap: 12px;
+  --ccs-gap-sm: 8px;
+
+  /* Type. */
+  --ccs-font: "Microsoft YaHei UI", "Microsoft YaHei", "Segoe UI", system-ui, sans-serif;
+  --ccs-mono: "Cascadia Mono", Consolas, "Courier New", monospace;
+  --ccs-eyebrow: 10px;
+
+  /* Legacy aliases so an un-migrated component still paints correctly. */
+  --ccs-card: var(--ccs-panel-2);
+  --ccs-card-hover: var(--ccs-panel);
+  --ccs-panel-alt: var(--ccs-panel-2);
+  --ccs-accent-hover-legacy: #9a6c3b;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --ccs-bg: #232720;
+  --ccs-sidebar: #292d26;
+  --ccs-panel: #292d26;
+  --ccs-panel-2: #30352c;
+  --ccs-canvas: #1e221d;
+  --ccs-inset: #22271f;
+
+  --ccs-border: #444b3e;
+  --ccs-border-soft: #363e31;
+  --ccs-border-strong: #58614e;
+
+  --ccs-text: #e8e5dc;
+  --ccs-text-soft: #c9c6bc;
+  --ccs-muted: #a6a899;
+  --ccs-disabled: #7b7e72;
+
+  --ccs-accent: #c8965c;
+  --ccs-accent-hover: #d7a468;
+  --ccs-accent-soft: #33291d;
+  --ccs-accent-ink: #f0d9bb;
+
+  --ccs-ink: #d7d7c6;
+  --ccs-ink-hover: #f5f2e9;
+  --ccs-signal: #a3b18b;
+  --ccs-marker: #74552b;
+  --ccs-shadow: 0 12px 30px #0006;
+
+  --ccs-danger: #d97a68;
+  --ccs-danger-soft: #3a2420;
+  --ccs-warning: #d3ab5f;
+  --ccs-warning-soft: #332a19;
+  --ccs-ok: #8fb183;
+  --ccs-ok-soft: #22301f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--ccs-bg);
+  color: var(--ccs-text);
+  font-family: var(--ccs-font);
+  font-size: 13px;
+  line-height: 1.45;
+  /* The shell is a fixed desktop layout; page-level scrolling would be a bug. */
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  height: 100vh;
+  display: grid;
+  grid-template-columns: var(--ccs-rail-width) minmax(0, 1fr);
+  grid-template-rows: 66px minmax(0, 1fr);
+}
+
+.signal { display: inline-block; width: 5px; height: 5px; flex-shrink: 0; background: var(--ccs-signal); }
+.icon-button { display: inline-grid; place-items: center; min-height: 28px; min-width: 28px; padding: 4px; border-color: transparent; background: transparent; }
+.icon-button:hover:not(:disabled) { border-color: transparent; background: var(--ccs-border-soft); }
+.icon-button svg { flex-shrink: 0; }
+
+.workspace-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--ccs-inspector-width);
+  gap: var(--ccs-workspace-gap);
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+}
+
+.workspace-pane, .inspector-pane {
+  background: var(--ccs-panel);
+  border: 1px solid var(--ccs-border);
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+}
+
+.studio-dialog {
+  width: min(520px, calc(100vw - 32px));
+  max-height: calc(100vh - 32px);
+  overflow: auto;
+  padding: 22px 27px 26px;
+  border: 1px solid var(--ccs-border);
+  background: var(--ccs-panel);
+  color: var(--ccs-text);
+  box-shadow: var(--ccs-shadow);
+}
+.studio-dialog::backdrop { background: #26262077; }
+.dialog-heading { padding-bottom: 12px; margin-bottom: 15px; border-bottom: 1px solid var(--ccs-border); display: flex; justify-content: space-between; align-items: center; gap: 14px; }
+.dialog-heading h2 { margin: 0; font-weight: 500; font-size: 19px; }
+
+@media (max-width: 1180px) {
+  :root { --ccs-main-pad: 20px; --ccs-rail-width: 174px; --ccs-inspector-width: 235px; --ccs-workspace-gap: 12px; }
+}
+@media (max-width: 1010px) {
+  :root { --ccs-rail-width: 64px; }
+}
+@media (max-width: 760px) {
+  :root { --ccs-main-pad: 12px; --ccs-rail-width: 53px; }
+  #app { grid-template-rows: 56px minmax(0, 1fr); }
+}
+
+/* ---------------------------------------------------------------- typography */
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.eyebrow {
+  font-size: var(--ccs-eyebrow);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ccs-muted);
+  font-family: var(--ccs-mono);
+}
+
+.num {
+  font-family: var(--ccs-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 11px;
+  color: var(--ccs-muted);
+}
+
+.mono {
+  font-family: var(--ccs-mono);
+}
+
+.muted {
+  color: var(--ccs-muted);
+}
+
+.soft {
+  color: var(--ccs-text-soft);
+}
+
+/* ---------------------------------------------------------------- controls */
+button {
+  font-family: inherit;
+  font-size: 12.5px;
+  min-height: 30px;
+  padding: 0 12px;
+  background: var(--ccs-panel-2);
+  color: var(--ccs-text);
+  border: 1px solid var(--ccs-border);
+  border-radius: var(--ccs-radius);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 100ms ease, border-color 100ms ease, color 100ms ease;
+}
+
+button:hover:not(:disabled) {
+  background: var(--ccs-accent-soft);
+  border-color: var(--ccs-accent);
+}
+
+button:active:not(:disabled) {
+  background: var(--ccs-accent-soft);
+}
+
+button:disabled {
+  color: var(--ccs-disabled);
+  background: transparent;
+  border-color: var(--ccs-border-soft);
+  cursor: default;
+}
+
+/* The primary action is the concept's near-black block: the one thing to press. */
+button.primary {
+  background: var(--ccs-ink);
+  border-color: var(--ccs-ink);
+  color: var(--ccs-bg);
+  font-weight: 600;
+}
+
+button.primary:hover:not(:disabled) {
+  background: var(--ccs-ink-hover);
+  border-color: var(--ccs-ink-hover);
+  color: var(--ccs-bg);
+}
+
+button.primary:disabled {
+  background: transparent;
+  color: var(--ccs-disabled);
+  border-color: var(--ccs-border-soft);
+}
+
+/* Secondary emphasis: bordered, accent ink. Used for "preview", "rescan". */
+button.accent {
+  border-color: var(--ccs-accent);
+  color: var(--ccs-accent-ink);
+  background: var(--ccs-accent-soft);
+}
+
+button.ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--ccs-text-soft);
+  padding: 0 8px;
+}
+
+button.ghost:hover:not(:disabled) {
+  background: var(--ccs-accent-soft);
+  border-color: transparent;
+}
+
+button.mini {
+  min-height: 22px;
+  padding: 0 7px;
+  font-size: 11px;
+}
+
+button.danger-text {
+  color: var(--ccs-danger);
+}
+
+input,
+select,
+textarea {
+  min-height: 30px;
+  padding: 0 8px;
+  background: var(--ccs-inset);
+  color: var(--ccs-text);
+  border: 1px solid var(--ccs-border);
+  border-radius: var(--ccs-radius);
+  font-family: inherit;
+  font-size: 12.5px;
+  min-width: 0;
+}
+
+input[type='number'] {
+  font-family: var(--ccs-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+textarea {
+  padding: 6px 8px;
+  resize: vertical;
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--ccs-accent);
+  outline-offset: 1px;
+}
+
+input[type='checkbox'] {
+  accent-color: var(--ccs-accent);
+  min-height: 0;
+  width: 14px;
+  height: 14px;
+  vertical-align: -2px;
+}
+
+input[type='range'] {
+  accent-color: var(--ccs-accent);
+  min-height: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+}
+
+label.check {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--ccs-text-soft);
+  cursor: pointer;
+}
+
+/* ---------------------------------------------------------------- layout */
+.row {
+  display: flex;
+  align-items: center;
+  gap: var(--ccs-gap-sm);
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.row.tight {
+  gap: 6px;
+}
+
+.row.spread {
+  justify-content: space-between;
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ccs-gap-sm);
+  min-width: 0;
+}
+
+.divider {
+  height: 1px;
+  background: var(--ccs-border-soft);
+  margin: 2px 0;
+}
+
+.caption {
+  font-size: 11px;
+  color: var(--ccs-muted);
+}
+
+/* A path chip: always shows the real path, truncating only visually. */
+.path {
+  font-family: var(--ccs-mono);
+  font-size: 11px;
+  color: var(--ccs-text-soft);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* Chips: state labels. Not decorative badges. */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 1px 7px;
+  border: 1px solid var(--ccs-border);
+  border-radius: 999px;
+  font-size: 10.5px;
+  color: var(--ccs-muted);
+  white-space: nowrap;
+}
+
+.chip.ok {
+  border-color: var(--ccs-ok);
+  color: var(--ccs-ok);
+  background: var(--ccs-ok-soft);
+}
+
+.chip.warn {
+  border-color: var(--ccs-warning);
+  color: var(--ccs-warning);
+  background: var(--ccs-warning-soft);
+}
+
+.chip.danger {
+  border-color: var(--ccs-danger);
+  color: var(--ccs-danger);
+  background: var(--ccs-danger-soft);
+}
+
+.chip.accent {
+  border-color: var(--ccs-accent);
+  color: var(--ccs-accent-ink);
+  background: var(--ccs-accent-soft);
+}
+
+/* Scroll regions: every list/table/canvas scrolls on its own. */
+.scroll {
+  overflow: auto;
+  min-height: 0;
+}
+
+.scroll::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.scroll::-webkit-scrollbar-thumb {
+  background: var(--ccs-border);
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+
+.scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* A hairline table, used by the operation preview and the batch step contract. */
+table.flat {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+table.flat th,
+table.flat td {
+  text-align: left;
+  padding: 5px 8px;
+  border-bottom: 1px solid var(--ccs-border-soft);
+  vertical-align: top;
+}
+
+table.flat th {
+  color: var(--ccs-muted);
+  font-weight: 500;
+  font-size: 11px;
+  border-bottom-color: var(--ccs-border);
+}
+
+table.flat tr:last-child td {
+  border-bottom: none;
+}
+
+/* An empty state is a deliberate, quiet block, not a broken panel. */
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 28px 16px;
+  border: 1px dashed var(--ccs-border);
+  border-radius: var(--ccs-radius);
+  color: var(--ccs-muted);
+  text-align: center;
+  background: transparent;
+}
+
+.empty strong {
+  color: var(--ccs-text-soft);
+  font-weight: 500;
+}
+
+/* Inline note: a single line of consequence, not a banner. */
+.note {
+  font-size: 11.5px;
+  color: var(--ccs-muted);
+  margin: 0;
+}
+
+.warnline {
+  border-left: 2px solid var(--ccs-warning);
+  background: var(--ccs-warning-soft);
+  color: var(--ccs-warning);
+  padding: 5px 9px;
+  font-size: 11.5px;
+  margin: 0;
+}
+
+.dangerline {
+  border-left: 2px solid var(--ccs-danger);
+  background: var(--ccs-danger-soft);
+  color: var(--ccs-danger);
+  padding: 5px 9px;
+  font-size: 11.5px;
+  margin: 0;
+}
+
+/* Field: a label above its control, label widths uniform inside a grid. */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.field > label,
+.field > .label {
+  font-size: 11px;
+  color: var(--ccs-muted);
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 8px 10px;
+  align-items: end;
+}
+
+kbd {
+  font-family: var(--ccs-mono);
+  font-size: 10.5px;
+  border: 1px solid var(--ccs-border);
+  border-bottom-width: 2px;
+  border-radius: 3px;
+  padding: 0 4px;
+  color: var(--ccs-muted);
+  background: var(--ccs-panel-2);
+}
+
+/* Respect reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* Narrow windows: the shell collapses the sidebar to numbers and stacks rows. */
+@media (max-width: 980px) {
+  .row {
+    gap: 6px;
+  }
+}

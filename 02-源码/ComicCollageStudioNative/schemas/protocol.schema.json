@@ -1,0 +1,941 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://comiccollage.invalid/schemas/protocol.schema.json",
+ "title": "ComicCollageStudio protocol v1",
+ "description": "Generated from the running router by tools/generate_schemas.py. Do not edit by hand: the sample values in contract-samples.json are real responses.",
+ "protocolVersion": 1,
+ "oneOf": [
+  {
+   "$ref": "#/$defs/request"
+  },
+  {
+   "$ref": "#/$defs/successResponse"
+  },
+  {
+   "$ref": "#/$defs/failureResponse"
+  },
+  {
+   "$ref": "#/$defs/event"
+  }
+ ],
+ "$defs": {
+  "request": {
+   "type": "object",
+   "properties": {
+    "protocolVersion": {
+     "const": 1
+    },
+    "kind": {
+     "const": "request"
+    },
+    "requestId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 256
+    },
+    "method": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 128
+    },
+    "params": {
+     "type": "object"
+    }
+   },
+   "required": [
+    "protocolVersion",
+    "kind",
+    "requestId",
+    "method"
+   ],
+   "additionalProperties": false
+  },
+  "successResponse": {
+   "type": "object",
+   "properties": {
+    "protocolVersion": {
+     "const": 1
+    },
+    "kind": {
+     "const": "response"
+    },
+    "requestId": {
+     "type": "string"
+    },
+    "ok": {
+     "const": true
+    },
+    "result": {}
+   },
+   "required": [
+    "protocolVersion",
+    "kind",
+    "requestId",
+    "ok",
+    "result"
+   ],
+   "not": {
+    "required": [
+     "error"
+    ]
+   }
+  },
+  "failureResponse": {
+   "type": "object",
+   "properties": {
+    "protocolVersion": {
+     "const": 1
+    },
+    "kind": {
+     "const": "response"
+    },
+    "requestId": {
+     "type": "string"
+    },
+    "ok": {
+     "const": false
+    },
+    "error": {
+     "$ref": "#/$defs/error"
+    }
+   },
+   "required": [
+    "protocolVersion",
+    "kind",
+    "requestId",
+    "ok",
+    "error"
+   ],
+   "not": {
+    "required": [
+     "result"
+    ]
+   }
+  },
+  "error": {
+   "type": "object",
+   "properties": {
+    "code": {
+     "$ref": "#/$defs/errorCode"
+    },
+    "message": {
+     "type": "string"
+    },
+    "details": {
+     "type": "string"
+    },
+    "retryable": {
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "code",
+    "message"
+   ]
+  },
+  "errorCode": {
+   "type": "string",
+   "enum": [
+    "INVALID_ARGUMENT",
+    "UNSUPPORTED_PROTOCOL",
+    "STALE_VERSION",
+    "SOURCE_CHANGED",
+    "ASSET_MISSING",
+    "UNSUPPORTED_FORMAT",
+    "OUTPUT_CONFLICT",
+    "UNSAFE_PATH",
+    "PERMISSION_DENIED",
+    "DISK_FULL",
+    "MEMORY_LIMIT",
+    "PDF_PASSWORD_REQUIRED",
+    "PDF_ERROR",
+    "RUNTIME_UNAVAILABLE",
+    "INTERNAL_ERROR",
+    "CANCELLED"
+   ]
+  },
+  "event": {
+   "type": "object",
+   "properties": {
+    "protocolVersion": {
+     "const": 1
+    },
+    "kind": {
+     "const": "event"
+    },
+    "event": {
+     "type": "string"
+    },
+    "sequence": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "jobId": {
+     "type": "string"
+    },
+    "projectVersion": {
+     "type": "integer"
+    },
+    "payload": {
+     "type": "object"
+    }
+   },
+   "required": [
+    "protocolVersion",
+    "kind",
+    "event",
+    "sequence",
+    "payload"
+   ]
+  },
+  "methodResults": {
+   "type": "object",
+   "description": "Observed result shape per method, inferred from real responses.",
+   "properties": {
+    "app.initialize": {
+     "type": "object",
+     "properties": {
+      "appVersion": {
+       "type": "string"
+      },
+      "capabilities": {
+       "type": "object",
+       "properties": {
+        "imageFormats": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "methods": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "pdf": {
+         "type": "boolean"
+        },
+        "pdfJavascript": {
+         "type": "boolean"
+        },
+        "pdfXfa": {
+         "type": "boolean"
+        }
+       },
+       "required": [
+        "imageFormats",
+        "methods",
+        "pdf",
+        "pdfJavascript",
+        "pdfXfa"
+       ]
+      },
+      "limits": {
+       "type": "object",
+       "properties": {
+        "maxConcurrentJobs": {
+         "type": "integer"
+        },
+        "maxQueuedJobs": {
+         "type": "integer"
+        }
+       },
+       "required": [
+        "maxConcurrentJobs",
+        "maxQueuedJobs"
+       ]
+      },
+      "protocolVersion": {
+       "type": "integer"
+      }
+     },
+     "required": [
+      "appVersion",
+      "capabilities",
+      "limits",
+      "protocolVersion"
+     ]
+    },
+    "dialogs.selectDirectory": {
+     "type": "object",
+     "properties": {
+      "cancelled": {
+       "type": "boolean"
+      },
+      "grants": {
+       "type": "array",
+       "items": {}
+      }
+     },
+     "required": [
+      "cancelled",
+      "grants"
+     ]
+    },
+    "assets.scan": {
+     "type": "object",
+     "properties": {
+      "assets": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "createdTicks": {
+          "type": "integer"
+         },
+         "height": {
+          "type": "integer"
+         },
+         "landscape": {
+          "type": "boolean"
+         },
+         "modifiedTicks": {
+          "type": "integer"
+         },
+         "name": {
+          "type": "string"
+         },
+         "path": {
+          "type": "string"
+         },
+         "sizeBytes": {
+          "type": "integer"
+         },
+         "width": {
+          "type": "integer"
+         }
+        },
+        "required": [
+         "createdTicks",
+         "height",
+         "landscape",
+         "modifiedTicks",
+         "name",
+         "path",
+         "sizeBytes",
+         "width"
+        ],
+        "x-optional": []
+       }
+      },
+      "policy": {
+       "type": "string"
+      },
+      "skipped": {
+       "type": "array",
+       "items": {}
+      }
+     },
+     "required": [
+      "assets",
+      "policy",
+      "skipped"
+     ]
+    },
+    "batch.preflight": {
+     "type": "object",
+     "properties": {
+      "batchCompatibleDefault": {
+       "type": "boolean"
+      },
+      "bookCount": {
+       "type": "integer"
+      },
+      "books": {
+       "type": "array",
+       "items": {}
+      },
+      "booksWithoutImages": {
+       "type": "array",
+       "items": {}
+      },
+      "pipelineValid": {
+       "type": "boolean"
+      },
+      "problems": {
+       "type": "array",
+       "items": {}
+      },
+      "root": {
+       "type": "string"
+      },
+      "stepCount": {
+       "type": "integer"
+      },
+      "steps": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "accepts": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         },
+         "index": {
+          "type": "integer"
+         },
+         "keepsOutput": {
+          "type": "boolean"
+         },
+         "label": {
+          "type": "string"
+         },
+         "operation": {
+          "type": "string"
+         },
+         "outputs": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         },
+         "produces": {
+          "type": "string"
+         },
+         "terminal": {
+          "type": "boolean"
+         }
+        },
+        "required": [
+         "accepts",
+         "index",
+         "keepsOutput",
+         "label",
+         "operation",
+         "outputs",
+         "produces",
+         "terminal"
+        ],
+        "x-optional": []
+       }
+      }
+     },
+     "required": [
+      "batchCompatibleDefault",
+      "bookCount",
+      "books",
+      "booksWithoutImages",
+      "pipelineValid",
+      "problems",
+      "root",
+      "stepCount",
+      "steps"
+     ]
+    },
+    "covers.preview": {
+     "type": "object",
+     "properties": {
+      "cropMarksInPreview": {
+       "type": "boolean"
+      },
+      "geometry": {
+       "type": "object",
+       "properties": {
+        "canvasHeightMm": {
+         "type": "number"
+        },
+        "canvasHeightPx": {
+         "type": "integer"
+        },
+        "canvasWidthMm": {
+         "type": "number"
+        },
+        "canvasWidthPx": {
+         "type": "integer"
+        },
+        "coverWidthMm": {
+         "type": "number"
+        },
+        "coverWidthPx": {
+         "type": "integer"
+        },
+        "flapWidthMm": {
+         "type": "number"
+        },
+        "flapWidthPx": {
+         "type": "integer"
+        },
+        "spineWidthMm": {
+         "type": "number"
+        },
+        "spineWidthPx": {
+         "type": "integer"
+        },
+        "totalHeightMm": {
+         "type": "number"
+        },
+        "totalHeightPx": {
+         "type": "integer"
+        },
+        "totalWidthMm": {
+         "type": "number"
+        },
+        "totalWidthPx": {
+         "type": "integer"
+        }
+       },
+       "required": [
+        "canvasHeightMm",
+        "canvasHeightPx",
+        "canvasWidthMm",
+        "canvasWidthPx",
+        "coverWidthMm",
+        "coverWidthPx",
+        "flapWidthMm",
+        "flapWidthPx",
+        "spineWidthMm",
+        "spineWidthPx",
+        "totalHeightMm",
+        "totalHeightPx",
+        "totalWidthMm",
+        "totalWidthPx"
+       ]
+      },
+      "height": {
+       "type": "integer"
+      },
+      "pageCount": {
+       "type": "integer"
+      },
+      "previewId": {
+       "type": "string"
+      },
+      "previewUrl": {
+       "type": "string"
+      },
+      "scale": {
+       "type": "number"
+      },
+      "sizesText": {
+       "type": "string"
+      },
+      "unfoldExceedsCanvas": {
+       "type": "boolean"
+      },
+      "unfoldLayout": {
+       "type": "object",
+       "properties": {
+        "height": {
+         "type": "integer"
+        },
+        "pageWindows": {
+         "type": "array",
+         "items": {
+          "type": "array",
+          "items": {
+           "type": "object",
+           "properties": {
+            "height": {
+             "type": "integer"
+            },
+            "width": {
+             "type": "integer"
+            },
+            "x": {
+             "type": "integer"
+            },
+            "y": {
+             "type": "integer"
+            }
+           },
+           "required": [
+            "height",
+            "width",
+            "x",
+            "y"
+           ]
+          }
+         }
+        },
+        "regions": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "height": {
+            "type": "integer"
+           },
+           "region": {
+            "type": "string"
+           },
+           "width": {
+            "type": "integer"
+           },
+           "x": {
+            "type": "integer"
+           },
+           "y": {
+            "type": "integer"
+           }
+          },
+          "required": [
+           "height",
+           "region",
+           "width",
+           "x",
+           "y"
+          ],
+          "x-optional": []
+         }
+        },
+        "width": {
+         "type": "integer"
+        }
+       },
+       "required": [
+        "height",
+        "pageWindows",
+        "regions",
+        "width"
+       ]
+      },
+      "width": {
+       "type": "integer"
+      }
+     },
+     "required": [
+      "cropMarksInPreview",
+      "geometry",
+      "height",
+      "pageCount",
+      "previewId",
+      "previewUrl",
+      "scale",
+      "sizesText",
+      "unfoldExceedsCanvas",
+      "unfoldLayout",
+      "width"
+     ]
+    },
+    "plans.buildImposition": {
+     "type": "object",
+     "properties": {
+      "audit": {
+       "type": "object",
+       "properties": {
+        "blankCount": {
+         "type": "integer"
+        },
+        "duplicateSources": {
+         "type": "array",
+         "items": {}
+        },
+        "missingSources": {
+         "type": "array",
+         "items": {}
+        },
+        "ok": {
+         "type": "boolean"
+        },
+        "sourceCount": {
+         "type": "integer"
+        }
+       },
+       "required": [
+        "blankCount",
+        "duplicateSources",
+        "missingSources",
+        "ok",
+        "sourceCount"
+       ]
+      },
+      "canvasCount": {
+       "type": "integer"
+      },
+      "canvasHeightPx": {
+       "type": "integer"
+      },
+      "canvasWidthPx": {
+       "type": "integer"
+      },
+      "canvases": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "fileName": {
+          "type": "string"
+         },
+         "groupDir": {
+          "type": "string"
+         },
+         "index": {
+          "type": "integer"
+         },
+         "pages": {
+          "type": "array",
+          "items": {
+           "type": "object",
+           "properties": {
+            "assetPath": {
+             "type": "string"
+            },
+            "blank": {
+             "type": "boolean"
+            },
+            "blankReason": {
+             "type": "null"
+            },
+            "chapterStart": {
+             "type": "boolean"
+            },
+            "fit": {
+             "type": "string"
+            },
+            "fitRegion": {
+             "type": "string"
+            },
+            "pageNumber": {
+             "type": "integer"
+            },
+            "sourceIndex": {
+             "type": "integer"
+            },
+            "splitPart": {
+             "type": "null"
+            },
+            "visualSlot": {
+             "type": "integer"
+            }
+           },
+           "required": [
+            "assetPath",
+            "blank",
+            "blankReason",
+            "chapterStart",
+            "fit",
+            "fitRegion",
+            "pageNumber",
+            "sourceIndex",
+            "splitPart",
+            "visualSlot"
+           ],
+           "x-optional": []
+          }
+         },
+         "sheetInSignature": {
+          "type": "null"
+         },
+         "sheetNumber": {
+          "type": "integer"
+         },
+         "side": {
+          "type": "string"
+         },
+         "signatureNumber": {
+          "type": "null"
+         }
+        },
+        "required": [
+         "fileName",
+         "groupDir",
+         "index",
+         "pages",
+         "sheetInSignature",
+         "sheetNumber",
+         "side",
+         "signatureNumber"
+        ],
+        "x-optional": []
+       }
+      },
+      "effectiveBaseMode": {
+       "type": "string"
+      },
+      "impositionVersion": {
+       "type": "string"
+      },
+      "logicalPageCount": {
+       "type": "integer"
+      },
+      "paperHeightMm": {
+       "type": "number"
+      },
+      "paperWidthMm": {
+       "type": "number"
+      },
+      "planId": {
+       "type": "string"
+      },
+      "planVersion": {
+       "type": "integer"
+      },
+      "printInstructions": {
+       "type": "object",
+       "properties": {
+        "cut": {
+         "type": "null"
+        },
+        "duplexFlip": {
+         "type": "null"
+        },
+        "fold": {
+         "type": "null"
+        },
+        "steps": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        }
+       },
+       "required": [
+        "cut",
+        "duplexFlip",
+        "fold",
+        "steps"
+       ]
+      },
+      "readingPages": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "assetPath": {
+          "type": "string"
+         },
+         "blank": {
+          "type": "boolean"
+         },
+         "blankReason": {
+          "type": "null"
+         },
+         "chapterStart": {
+          "type": "boolean"
+         },
+         "fit": {
+          "type": "string"
+         },
+         "fitRegion": {
+          "type": "string"
+         },
+         "locations": {
+          "type": "array",
+          "items": {
+           "type": "object",
+           "properties": {
+            "canvasIndex": {
+             "type": "integer"
+            },
+            "visualSlot": {
+             "type": "integer"
+            }
+           },
+           "required": [
+            "canvasIndex",
+            "visualSlot"
+           ],
+           "x-optional": []
+          }
+         },
+         "pageNumber": {
+          "type": "integer"
+         },
+         "sourceIndex": {
+          "type": "integer"
+         },
+         "splitPart": {
+          "type": "null"
+         }
+        },
+        "required": [
+         "assetPath",
+         "blank",
+         "blankReason",
+         "chapterStart",
+         "fit",
+         "fitRegion",
+         "locations",
+         "pageNumber",
+         "sourceIndex",
+         "splitPart"
+        ],
+        "x-optional": []
+       }
+      },
+      "serialMapping": {
+       "type": "string"
+      },
+      "sheetCount": {
+       "type": "integer"
+      },
+      "signatureCount": {
+       "type": "null"
+      },
+      "warnings": {
+       "type": "array",
+       "items": {}
+      }
+     },
+     "required": [
+      "audit",
+      "canvasCount",
+      "canvasHeightPx",
+      "canvasWidthPx",
+      "canvases",
+      "effectiveBaseMode",
+      "impositionVersion",
+      "logicalPageCount",
+      "paperHeightMm",
+      "paperWidthMm",
+      "planId",
+      "planVersion",
+      "printInstructions",
+      "readingPages",
+      "serialMapping",
+      "sheetCount",
+      "signatureCount",
+      "warnings"
+     ]
+    },
+    "previews.request": {
+     "type": "object",
+     "properties": {
+      "canvasIndex": {
+       "type": "integer"
+      },
+      "height": {
+       "type": "integer"
+      },
+      "mimeType": {
+       "type": "string"
+      },
+      "planId": {
+       "type": "string"
+      },
+      "planVersion": {
+       "type": "integer"
+      },
+      "previewId": {
+       "type": "string"
+      },
+      "previewUrl": {
+       "type": "string"
+      },
+      "warnings": {
+       "type": "array",
+       "items": {}
+      },
+      "width": {
+       "type": "integer"
+      }
+     },
+     "required": [
+      "canvasIndex",
+      "height",
+      "mimeType",
+      "planId",
+      "planVersion",
+      "previewId",
+      "previewUrl",
+      "warnings",
+      "width"
+     ]
+    }
+   }
+  }
+ }
+}

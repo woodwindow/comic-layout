@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "description": "Pinned third-party dependencies for ComicCollageStudioNative. Every archive is verified by SHA256 before it is unpacked. tools/prepare-deps.ps1 reads this file; docs/DEPENDENCIES.md is generated from it.",
+  "generatedAt": "2026-11-17",
+  "dependencies": [
+    {
+      "name": "Microsoft.Web.WebView2",
+      "purpose": "WebView2 host control: embedded Chromium runtime, WebMessage bridge, WebResourceRequested.",
+      "version": "1.0.4314.35",
+      "kind": "nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.4314.35/microsoft.web.webview2.1.0.4314.35.nupkg",
+      "sha256": "90778deb1b77e36292828b4b5833c9255c27533f40e0ddd55891ae718944edc4",
+      "bytes": 9818548,
+      "architecture": "x64 (anycpu package, x64 native loader used)",
+      "prepareInto": "third_party/webview2-sdk",
+      "license": "Microsoft proprietary redistributable; see packaging/licenses/WebView2-SDK.txt",
+      "mustShip": ["WebView2LoaderStatic.lib is linked statically; no loader DLL is shipped"]
+    },
+    {
+      "name": "PDFium",
+      "purpose": "PDF page rendering (PDF -> PNG) and page assembly verification. build bblanchon/pdfium-binaries chromium/8165.",
+      "version": "160.0.8165.0 (chromium/8165)",
+      "kind": "tar.gz",
+      "url": "https://github.com/bblanchon/pdfium-binaries/releases/download/chromium%2F8165/pdfium-win-x64.tgz",
+      "sha256": "ca7338ae7779b8b1b82f4580305c4d762d214f8df1d54b47647fe3cc75989ded",
+      "bytes": 4043420,
+      "architecture": "x64",
+      "buildOptions": "is_component_build=false is_debug=false pdf_enable_v8=false pdf_enable_xfa=false pdf_is_standalone=true pdf_use_partition_alloc=false target_cpu=\"x64\" target_os=\"win\"",
+      "urlTemplate": "https://github.com/bblanchon/pdfium-binaries/releases/download/chromium%2F{commit}/pdfium-win-x64.tgz",
+      "prepareInto": "third_party/pdfium",
+      "license": "BSD-3-Clause plus bundled third-party licenses; see third_party/pdfium/licenses/ and packaging/licenses/PDFium.txt",
+      "mustShip": ["pdfium.dll"],
+      "notes": "V8 and XFA are disabled in this build. JavaScript actions inside PDFs and XFA forms are therefore unsupported and must be disclosed in the capability report and user documentation."
+    },
+    {
+      "name": "nlohmann/json",
+      "purpose": "JSON parsing/serialisation for the project file, config migration and the host/frontend protocol.",
+      "version": "3.11.3",
+      "kind": "zip",
+      "url": "https://github.com/nlohmann/json/releases/download/v3.11.3/include.zip",
+      "sha256": "a22461d13119ac5c78f205d3df1db13403e58ce1bb1794edc9313677313f4a9d",
+      "bytes": 299825,
+      "architecture": "any (header only)",
+      "prepareInto": "third_party/json",
+      "license": "MIT; package as packaging/licenses/nlohmann-json.txt",
+      "mustShip": []
+    },
+    {
+      "name": "libwebp",
+      "purpose": "WebP decode (and encode) so PNG/JPEG/BMP/TIFF/WebP support does not depend on an optional Store codec pack.",
+      "version": "1.4.0",
+      "kind": "tar.gz",
+      "url": "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.4.0.tar.gz",
+      "sha256": "61f873ec69e3be1b99535634340d5bde750b2e4447caa1db9f61be3fd49ab1e5",
+      "bytes": 4281370,
+      "architecture": "source, built x64 static",
+      "prepareInto": "third_party/src/libwebp-1.4.0",
+      "license": "BSD-3-Clause; see packaging/licenses/libwebp.txt",
+      "mustShip": [],
+      "notes": "Built as a static library by the main CMake build, so no libwebp DLL is distributed."
+    }
+  ],
+  "frontend": {
+    "note": "Node/npm are development-only dependencies. The packaged application contains only the built dist/ assets embedded in the executable.",
+    "lockFile": "frontend/package-lock.json"
+  }
+}

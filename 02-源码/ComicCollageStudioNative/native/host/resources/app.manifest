@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Application manifest for ComicCollageStudioNative.
+
+  04 §3 requires: "Windows 主入口使用 Unicode API，启用正确 DPI awareness、长路径相关
+  manifest 和图标". This file supplies the DPI and long-path declarations; the icon comes
+  from the resource script.
+
+  Every element here is a real requirement, not decoration:
+
+  * longPathAware — without it, CreateFileW rejects paths over MAX_PATH even when the
+    process uses the \\?\ form inconsistently. The application supports deep output paths
+    (verified beyond 260 characters by ccs_test_long_path), and those only work reliably
+    when the process opts in here.
+
+  * dpiAware / dpiAwareness — the code calls SetProcessDpiAwarenessContext before any
+    window, but a manifest declaration means the setting is correct even if that call is
+    reordered or fails. permonitorv2 is required for a WebView2 host: system-DPI awareness
+    would bitmap-stretch the page on a scaled or secondary monitor.
+
+  * supportedOS — declares Windows 10/11. Without it GetVersionEx lies and some shell
+    behaviours fall back to compatibility shims.
+
+  * asInvoker — the program never needs elevation, and requesting anything else would break
+    a per-user install.
+
+  Signing is NOT claimed: see docs/KNOWN_ISSUES.md. The package is unsigned.
+-->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <assemblyIdentity
+      type="win32"
+      name="WoodWindow.ComicCollageStudio.Native"
+      version="1.0.0.0"
+      processorArchitecture="amd64"/>
+
+  <description>Comic Collage Studio</description>
+
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level="asInvoker" uiAccess="false"/>
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+
+  <compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1">
+    <application>
+      <!-- Windows 10 and 11 -->
+      <supportedOS Id="{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}"/>
+    </application>
+  </compatibility>
+
+  <application xmlns="urn:schemas-microsoft-com:asm.v3">
+    <windowsSettings>
+      <dpiAware xmlns="http://schemas.microsoft.com/SMI/2005/WindowsSettings">true/pm</dpiAware>
+      <dpiAwareness xmlns="http://schemas.microsoft.com/SMI/2016/WindowsSettings">permonitorv2,permonitor</dpiAwareness>
+      <longPathAware xmlns="http://schemas.microsoft.com/SMI/2016/WindowsSettings">true</longPathAware>
+      <activeCodePage xmlns="http://schemas.microsoft.com/SMI/2019/WindowsSettings">UTF-8</activeCodePage>
+    </windowsSettings>
+  </application>
+
+  <!-- The controls available to the host: common controls v6 for a modern-looking dialog. -->
+  <dependency>
+    <dependentAssembly>
+      <assemblyIdentity
+          type="win32"
+          name="Microsoft.Windows.Common-Controls"
+          version="6.0.0.0"
+          processorArchitecture="*"
+          publicKeyToken="6595b64144ccf1df"
+          language="*"/>
+    </dependentAssembly>
+  </dependency>
+</assembly>

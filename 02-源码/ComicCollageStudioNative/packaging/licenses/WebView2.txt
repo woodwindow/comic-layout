@@ -1,0 +1,19 @@
+Microsoft Edge WebView2
+=======================
+
+This application uses the Microsoft Edge WebView2 control together with:
+
+  * WebView2 SDK (Microsoft.Web.WebView2) version 1.0.4314.35
+  * Microsoft Edge WebView2 Evergreen Runtime (installed on the machine, NOT
+    redistributed with this package)
+
+The WebView2 SDK is redistributed under Microsoft's terms for the WebView2 SDK.
+The runtime is not shipped here: Windows 11 normally includes it, and it is
+installed alongside Microsoft Edge. A machine without it needs the runtime
+installed before this application can show its window.
+
+Licence and redistribution references:
+
+  https://learn.microsoft.com/microsoft-edge/webview2/
+  https://aka.ms/webview2license
+  https://learn.microsoft.com/microsoft-edge/webview2/concepts/distribution

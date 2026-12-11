@@ -1,0 +1,123 @@
+{
+ "generatedBy": "tools/make_test_fixtures.py",
+ "purpose": "Distributable inputs for the 05 §2 image-format matrix. Every image carries the same red|green|blue marker so a decoder channel swap is unmistakable.",
+ "fixtures": [
+  {
+   "file": "formats/marker.png",
+   "format": "PNG",
+   "width": 96,
+   "height": 64,
+   "bytes": 163,
+   "sha256": "fd808cc67dd9a306467742365b87b54f8c2bdbd02348939309d395eb7bc6906b",
+   "marker": "three vertical blocks: red | green | blue"
+  },
+  {
+   "file": "formats/marker.bmp",
+   "format": "BMP",
+   "width": 96,
+   "height": 64,
+   "bytes": 18486,
+   "sha256": "ed3a15fd39c02b8088ceff897fd1b6349006532d189d42ba8618b42f41e075c9",
+   "marker": "three vertical blocks: red | green | blue"
+  },
+  {
+   "file": "formats/marker.tiff",
+   "format": "TIFF",
+   "width": 96,
+   "height": 64,
+   "bytes": 18572,
+   "sha256": "913d4cddcc009bd4302e433d1bcb3d9e84d756d63ad151e9cbdadf29938d1c95",
+   "marker": "three vertical blocks: red | green | blue"
+  },
+  {
+   "file": "formats/marker.jpg",
+   "format": "JPEG",
+   "width": 96,
+   "height": 64,
+   "bytes": 968,
+   "sha256": "266e21ee48374e5886c22a04d38b318d827decabcc183d6ec859c95eda084f9a",
+   "marker": "three vertical blocks: red | green | blue"
+  },
+  {
+   "file": "formats/marker_q75.jpg",
+   "format": "JPEG",
+   "width": 96,
+   "height": 64,
+   "bytes": 774,
+   "sha256": "fe7eb13e811af5148d8ba0fdb0b4dd748f24760e4cf9b1a193b2e38294403419",
+   "marker": "three vertical blocks: red | green | blue"
+  },
+  {
+   "file": "formats/marker.webp",
+   "format": "WEBP",
+   "width": 96,
+   "height": 64,
+   "bytes": 62,
+   "sha256": "e05ac0a8ff0357f36ce027a3472d22b54ddd67a860e88c5ba0ec6fbaf5ce412a",
+   "marker": "three vertical blocks: red | green | blue"
+  },
+  {
+   "file": "formats/animated.gif",
+   "format": "GIF",
+   "width": 96,
+   "height": 64,
+   "frames": 2,
+   "bytes": 555,
+   "sha256": "56f66b906e4883e47c61696034e85b0e1376279760128205e2a31502d1a5ff34",
+   "marker": "frame 1 = marker, frame 2 = black; legacy semantics take frame 1"
+  },
+  {
+   "file": "formats/marker_alpha.png",
+   "format": "PNG",
+   "width": 96,
+   "height": 64,
+   "bytes": 187,
+   "sha256": "81c1f9760ba7e8d31aa5f54593af972cb356204ecb1e5a04e8648aa603adcf44",
+   "marker": "marker plus a fully transparent top-left quadrant"
+  },
+  {
+   "file": "formats/odd_width.png",
+   "format": "PNG",
+   "width": 95,
+   "height": 64,
+   "bytes": 158,
+   "sha256": "861c6a10cea2eb0a7fd131a995daa445acbc6c1bdab6c74f6793882d5831444c",
+   "marker": "95x64 solid red; mid = 95 // 2 = 47, right half is one pixel wider"
+  },
+  {
+   "file": "formats/corrupt_truncated.png",
+   "format": "corrupt",
+   "bytes": 10,
+   "sha256": "3d5ccb0cef4d3fd8b2474faf2038fbbb654c5c4e992aef8df4a48e8a3372d362",
+   "expected": "explicit error, never a blank image"
+  },
+  {
+   "file": "formats/corrupt_zero.jpg",
+   "format": "corrupt",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "expected": "explicit error, never a blank image"
+  },
+  {
+   "file": "formats/corrupt_header.tiff",
+   "format": "corrupt",
+   "bytes": 4,
+   "sha256": "75a2a13326b2a4a0b2265dbc2d0a91bfc7b540f0b10b5b9abd2a3fc9d7b83016",
+   "expected": "explicit error, never a blank image"
+  },
+  {
+   "file": "formats/corrupt_garbage.bmp",
+   "format": "corrupt",
+   "bytes": 14,
+   "sha256": "9eddda98a4437891aeaabc03d36253efb195957f5d76133bf8fd3338aaa2a419",
+   "expected": "explicit error, never a blank image"
+  },
+  {
+   "file": "formats/corrupt_riff.webp",
+   "format": "corrupt",
+   "bytes": 12,
+   "sha256": "44e65465e5e82733c8e5499cdd2fb106b8b703ea3f28da3b7da7f3a661267d6e",
+   "expected": "explicit error, never a blank image"
+  }
+ ]
+}

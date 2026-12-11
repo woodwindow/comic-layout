@@ -1,0 +1,9 @@
+/.build/
+/_pkgbuild/
+/02-源码/.build/
+/02-源码/_snapshots/
+/02-源码/ComicCollageStudioNative/work/
+/02-源码/ComicCollageStudioNative/output/
+__pycache__/
+*.pyc
+*.obj
